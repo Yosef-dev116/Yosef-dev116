@@ -37,7 +37,7 @@ TypeScript · React · D3
 
 ### [RescueFit](https://github.com/Yosef-dev116/RescueFit)
 
-Donation planning for receiving kitchens. The model reads a photo or a message. Deterministic code decides accept, accept part, or redirect. The live demo is canned and does not read what you upload.
+Donation planning for receiving kitchens. The model reads a photo or a message. Deterministic code decides accept, accept part, or redirect. The live demo runs on preloaded scenarios rather than live uploads.
 
 TypeScript · Next.js · Python
 
@@ -82,13 +82,6 @@ Python · OpenAI API · ChromaDB · BM25 · Streamlit
 - **AI and retrieval:** OpenAI API, LLM agents, RAG, hybrid search, evaluation pipelines, voice interfaces
 - **Data and deployment:** PostgreSQL, Neon, ChromaDB, Docker, Vercel, Render
 - **Tools:** Git, GitHub, VS Code, Linux, LaTeX
-
-## Current focus
-
-- Find a May 2027 co-op
-- Keep strengthening system design, testing, and deployment skills
-- Put the Translation Kiosk in front of a real hotel operator
-- Contribute to an open-source project
 
 ## Contact
 
