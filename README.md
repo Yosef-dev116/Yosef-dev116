@@ -2,11 +2,11 @@
 
 AI-First Developer at the PEI IT Alliance and Computer Science co-op student at the University of Prince Edward Island, with a minor in Mathematics.
 
-I build full-stack software and AI systems, usually with a bias toward verifying what the AI does instead of trusting it blindly. I am seeking a May 2027 co-op.
+I build full-stack software and AI systems, usually with a bias toward verifying what the AI does instead of trusting it blindly.
 
 ## What I'm working on
 
-- Seeking a May 2027 co-op while building software with AI at the PEI IT Alliance
+- Building The Foundry's member app for iPhone, Android, and the web at the PEI IT Alliance
 - Adding a voice layer to GatherBite, a group food-ordering agent with deterministic verification
 - Testing a real-time translation kiosk for hotel front desks after pitching it at Spark Tank 4.0
 - Improving how I design, test, and deploy reliable software
@@ -59,6 +59,7 @@ Python · OpenAI API · ChromaDB · BM25 · Streamlit
 
 ## Production work
 
+- **The Foundry app** — Building the member app for The Foundry on iPhone, Android, and the web during my co-op at PEI IT Alliance. Members use it to open doors, see events, and find each other.
 - **SendDay** — Co-founded an automated monthly newsletter SaaS that turns team updates into finished, ready-to-send newsletters.
 - **Signal Watch** — Built a self-hosted network and infrastructure monitoring dashboard during my AI-First Developer co-op at PEI IT Alliance for The Foundry, Charlottetown's tech and startup hub.
 
